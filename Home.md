@@ -9,7 +9,7 @@
 # 怎么使用
 
 - 根据平台下载对应的二进制，配置config.json，填入电影和电视剧的目录，支持多个，并从tmdb申请一个token，链接：https://www.themoviedb.org/settings/api。
-- 以守护进程方式运行程序，Windows下推荐使用WinSW，Linux下推荐使用systemd，Mac下使用launchctl，群晖可使用 Upstart Script。
+- 以守护进程方式运行程序，Windows下推荐使用WinSW，Linux下推荐使用systemd，Mac下使用launchctl，群晖可使用 Upstart Script。详情参考：[守护进程示例脚本](https://github.com/fengqi/kodi-metadata-tmdb-cli/wiki/%E5%AE%88%E6%8A%A4%E8%BF%9B%E7%A8%8B%E7%A4%BA%E4%BE%8B%E8%84%9A%E6%9C%AC)
 - Kodi媒体库刮削更改为仅本地，建议启用 `启动时更新资料库`
 
 # 关于开源协议
