@@ -6,6 +6,7 @@
 
 > If you use movie.nfo and later Export your library to Separate Files, Kodi will still create the nfo file in the <VideoFileName>.nfo format and two nfo files will exist. If a Refresh or rescan is run in future, and the above setting is still enabled, the <VideoFileName>.nfo file will be ignored in favour of movie.nfo, which means any changes you may have made to the library entry (play counts, watched status etc) will not be re-scanned back into the library.
 
+但是这里有一个特例，就是如果电影文件不在一个单独的目录，而是单文件，那么创建的 NFO 文件还是会使用 `<VideoFileName>.nfo` 格式
 
 参考：
 [NFO files/Movies](https://kodi.wiki/view/NFO_files/Movies)
